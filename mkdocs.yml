@@ -1,0 +1,26 @@
+# mkdocs.yml
+site_name: VerifiedSMS API Docs
+nav:
+  - API Reference: docs/apiv2.md
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - toc.integrate
+markdown_extensions:
+  - admonition
+  - footnotes
+  - codehilite
+  - tables
+  - toc:
+      permalink: true
+plugins:
+  - search
